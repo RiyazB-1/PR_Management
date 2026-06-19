@@ -1,6 +1,6 @@
 # PR Management — Property Rental Management Web App
 
-A full ASP.NET MVC web application for managing a property rental business — buildings, apartments, tenants, managers, owners, appointments, and messages. Built solo as an individual final project for a fifth-semester course on Web Server Application Development (course 420-DW4-AS, Fall 2023).
+A full ASP.NET MVC web application for managing a property rental business — buildings, apartments, tenants, managers, owners, appointments, and messages. Built solo as an individual final project for a course on Web Server Application Development (course 420-DW4-AS, Fall 2023).
 
 > **Note:** Database connection strings in `Web.config` have been redacted — replace `YOUR_SERVER`, `YOUR_USERNAME`, and `YOUR_PASSWORD` with your own SQL Server instance details to run it locally.
 
