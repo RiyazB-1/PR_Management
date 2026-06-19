@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="2cd254e9052b4cc986f1573cec9ed3e0" Name="Diagram1">
+        <EntityTypeShape EntityType="PRManagementDBModel.Apartment" Width="1.5" PointX="8" PointY="1.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="PRManagementDBModel.Appointment" Width="1.5" PointX="5.25" PointY="8.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="PRManagementDBModel.Building" Width="1.5" PointX="5.75" PointY="1.25" IsExpanded="true" />
+        <EntityTypeShape EntityType="PRManagementDBModel.Manager" Width="1.5" PointX="3" PointY="3.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="PRManagementDBModel.Message" Width="1.5" PointX="3" PointY="6.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="PRManagementDBModel.Owner" Width="1.5" PointX="3" PointY="9" IsExpanded="true" />
+        <EntityTypeShape EntityType="PRManagementDBModel.RoleMapping" Width="1.5" PointX="6" PointY="5.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="PRManagementDBModel.RoleMaster" Width="1.5" PointX="3.75" PointY="1.125" IsExpanded="true" />
+        <EntityTypeShape EntityType="PRManagementDBModel.Tenant" Width="1.5" PointX="3" PointY="14.5" IsExpanded="true" />
+        <EntityTypeShape EntityType="PRManagementDBModel.User" Width="1.5" PointX="0.75" PointY="7.125" IsExpanded="true" />
+        <AssociationConnector Association="PRManagementDBModel.FK_Apartment_Building" ManuallyRouted="false" />
+        <AssociationConnector Association="PRManagementDBModel.FK_Appointment_Manager" ManuallyRouted="false" />
+        <AssociationConnector Association="PRManagementDBModel.FK_Appointment_Tenant" ManuallyRouted="false" />
+        <AssociationConnector Association="PRManagementDBModel.FK_Manager_User" ManuallyRouted="false" />
+        <AssociationConnector Association="PRManagementDBModel.FK_Message_User_Receiver" ManuallyRouted="false" />
+        <AssociationConnector Association="PRManagementDBModel.FK_Message_User_Sender" ManuallyRouted="false" />
+        <AssociationConnector Association="PRManagementDBModel.FK_Owner_User" ManuallyRouted="false" />
+        <AssociationConnector Association="PRManagementDBModel.FK_RoleMapping_RoleMaster" ManuallyRouted="false" />
+        <AssociationConnector Association="PRManagementDBModel.FK_RoleMapping_User" ManuallyRouted="false" />
+        <AssociationConnector Association="PRManagementDBModel.FK_Tenant_User" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
